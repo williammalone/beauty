@@ -1,0 +1,4 @@
+:HL["/beauty/_next/static/chunks/0m2g20g1u96-g.css","style"]
+:HL["/beauty/_next/static/media/54fc36028e2bb174-s.p.20jfceqj9zyw9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/beauty/_next/static/media/83afe278b6a6bb3c-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"checkout","param":null,"prefetchHints":0,"slots":{"children":{"name":"cancelled","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"xZfD59XzK-Z8oB_w8CZ7W"}
